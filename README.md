@@ -7,6 +7,7 @@ Each game has its own privacy policy page, published through GitHub Pages and li
 ## Published Pages
 
 - Shardline: `shardline.html`
+- Lumarion: `lumarion.html`
 
 ## Purpose
 
